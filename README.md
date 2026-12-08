@@ -10,7 +10,7 @@ second AI turn those drawings into a picture.**
 ![Node](https://img.shields.io/badge/Node-24-5fa04e?logo=nodedotjs&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-backend-2496ed?logo=docker&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-[![CI](https://github.com/Drip1n/ai-doodle-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Drip1n/ai-doodle-lab/actions/workflows/ci.yml)
+[![CI](https://github.com/milansmiesko/ai-doodle-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/milansmiesko/ai-doodle-lab/actions/workflows/ci.yml)
 
 🌐 **Live:** <https://fontys-ai-lab.milansmiesko.nl/> · **API health:**
 <https://fontys-ai-doodle-api.milansmiesko.nl/api/health>
@@ -284,7 +284,7 @@ npm run test:e2e     # Playwright — real browser input
 ```
 
 At the post-workshop iteration
-[`997691a`](https://github.com/Drip1n/ai-doodle-lab/commit/997691a), on Node 26 (production runs
+[`997691a`](https://github.com/milansmiesko/ai-doodle-lab/commit/997691a), on Node 26 (production runs
 Node 24):
 
 | Check | Result |
@@ -365,7 +365,7 @@ health endpoint, redeploy and rollback, and the single-instance limitation.
 ### Demo mode — the default, no key, no server
 
 ```bash
-git clone https://github.com/Drip1n/ai-doodle-lab.git
+git clone https://github.com/milansmiesko/ai-doodle-lab.git
 cd ai-doodle-lab
 npm install
 npm run dev
@@ -632,8 +632,8 @@ Keep `main` always deployable and never force-push it.
   No provider credential is in this repository.
 - Built as a workshop tool for **Fontys ICT**; the Fontys ICT mark is used with that context in mind
   and remains the property of Fontys.
-- Developed by [**Drip1n**](https://github.com/Drip1n), with AI-assisted development
-  (Claude Code) throughout. The commit history records what was written when and by whom.
+- Built by [**Milan Smieško**](https://github.com/milansmiesko). A co-contributor added guided image creation and
+  the local image generation server. Developed with AI assistance (Claude Code).
 
 ## License
 
